@@ -1,0 +1,11 @@
+@"
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+job-agent/data/*.json
+job-agent/resume/*.pdf
+"@ | Set-Content -Encoding UTF8 .gitignore
